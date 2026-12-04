@@ -1,4 +1,3 @@
-<h1 align="center">Patrick C. Martins</h1>
 <p align="center"><b>Platform Engineer · DevOps · VoIP / Telephony</b><br>
 I build the platforms that keep voice and cloud workloads running: SIP edges, contact centers and the infrastructure underneath them.</p>
 
