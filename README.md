@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://ghchart.rshah.org/39d353/patrickcmartins" alt="GitHub contributions" width="100%">
+</p>
+
 <p align="center"><b>Platform Engineer · DevOps · VoIP / Telephony</b><br>
 I build the platforms that keep voice and cloud workloads running: SIP edges, contact centers and the infrastructure underneath them.</p>
 
